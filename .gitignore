@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/project files
+.vscode/
+.idea/
+
+# Log files
+*.log
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# PyTorch / Hugging Face cache
+*.pt
+*.bin
+.cache/
+
+
+# Environment variables / secrets
+.env
+
+# Temporary files
+*.tmp
